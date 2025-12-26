@@ -1,4 +1,3 @@
-Voici une version épurée, sobre et structurée de ton **README**, sans icônes graphiques, idéale pour un rendu professionnel et minimaliste sur GitHub.
 
 ---
 
